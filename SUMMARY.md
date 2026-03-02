@@ -1,33 +1,33 @@
 # Summary
 
-* [首页](README.md)
+* [首页](Home)
 
 ## 使用教程
 
-* [安装指南](docs/tutorials/Installation.md)
-* [初次使用](docs/tutorials/Getting-Started.md)
-* [创建游戏实例](docs/tutorials/Creating-Instance.md)
-* [安装 Mod](docs/tutorials/Installing-Mods.md)
+* [安装指南](tutorials-Installation)
+* [初次使用](tutorials-Getting-Started)
+* [创建游戏实例](tutorials-Creating-Instance)
+* [安装 Mod](tutorials-Installing-Mods)
 
 ## 功能文档
 
-* [实例管理](docs/features/Instance-Management.md)
-* [Mod 管理](docs/features/Mod-Management.md)
-* [NexusMods 集成](docs/features/NexusMods-Integration.md)
-* [Modpack 整合包](docs/features/Modpack-Support.md)
-* [下载管理器](docs/features/Download-Manager.md)
-* [SMAPI 管理](docs/features/SMAPI-Management.md)
-* [主题系统](docs/features/Theming.md)
-* [版本隔离](docs/features/Version-Isolation.md)
-* [设置选项](docs/features/Settings.md)
+* [实例管理](features-Instance-Management)
+* [Mod 管理](features-Mod-Management)
+* [NexusMods 集成](features-NexusMods-Integration)
+* [Modpack 整合包](features-Modpack-Support)
+* [下载管理器](features-Download-Manager)
+* [SMAPI 管理](features-SMAPI-Management)
+* [主题系统](features-Theming)
+* [版本隔离](features-Version-Isolation)
+* [设置选项](features-Settings)
 
 ## 开发文档
 
-* [项目结构](docs/development/Project-Structure.md)
-* [技术栈](docs/development/Tech-Stack.md)
-* [构建项目](docs/development/Building.md)
-* [贡献指南](docs/development/Contributing.md)
+* [项目结构](development-Project-Structure)
+* [技术栈](development-Tech-Stack)
+* [构建项目](development-Building)
+* [贡献指南](development-Contributing)
 
 ## Wiki 相关
 
-* [为 Wiki 作出贡献](docs/CONTRIBUTING.md)
+* [为 Wiki 作出贡献](CONTRIBUTING)

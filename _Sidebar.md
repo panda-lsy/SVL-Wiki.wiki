@@ -1,38 +1,38 @@
 ## 🏠 SVL Wiki
 
-[**首页**](./README)
+[**首页**](Home)
 
 ## 🚀 快速开始
 
-- [安装指南](./docs/tutorials/Installation)
-- [初次使用](./docs/tutorials/Getting-Started)
-- [创建实例](./docs/tutorials/Creating-Instance)
+- [安装指南](tutorials-Installation)
+- [初次使用](tutorials-Getting-Started)
+- [创建实例](tutorials-Creating-Instance)
 
 ## 📦 功能文档
 
-- [实例管理](./docs/features/Instance-Management)
-- [Mod 管理](./docs/features/Mod-Management)
-- [NexusMods 集成](./docs/features/NexusMods-Integration)
-- [Modpack 整合包](./docs/features/Modpack-Support)
-- [下载管理器](./docs/features/Download-Manager)
-- [主题外观](./docs/features/Theming)
+- [实例管理](features-Instance-Management)
+- [Mod 管理](features-Mod-Management)
+- [NexusMods 集成](features-NexusMods-Integration)
+- [Modpack 整合包](features-Modpack-Support)
+- [下载管理器](features-Download-Manager)
+- [主题外观](features-Theming)
 
 ## 🔧 高级功能
 
-- [版本隔离](./docs/features/Version-Isolation)
-- [SMAPI 管理](./docs/features/SMAPI-Management)
-- [设置配置](./docs/features/Settings)
+- [版本隔离](features-Version-Isolation)
+- [SMAPI 管理](features-SMAPI-Management)
+- [设置配置](features-Settings)
 
 ## 👨‍💻 开发文档
 
-- [项目结构](./docs/development/Project-Structure)
-- [技术栈](./docs/development/Tech-Stack)
-- [构建指南](./docs/development/Building)
-- [贡献指南](./docs/development/Contributing)
+- [项目结构](development-Project-Structure)
+- [技术栈](development-Tech-Stack)
+- [构建指南](development-Building)
+- [贡献指南](development-Contributing)
 
 ## 📚 Wiki 相关
 
-- [为 Wiki 作出贡献](./docs/CONTRIBUTING)
+- [为 Wiki 作出贡献](CONTRIBUTING)
 
 ## 🔗 外部链接
 
