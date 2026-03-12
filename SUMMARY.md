@@ -26,8 +26,8 @@
 * [项目结构](development-Project-Structure)
 * [技术栈](development-Tech-Stack)
 * [构建项目](development-Building)
-* [贡献指南](development-Contributing)
 
-## Wiki 相关
+## 贡献指南
 
-* [为 Wiki 作出贡献](CONTRIBUTING)
+* [对 Wiki 进行贡献](docs/community/Contributing.md)
+* [社区资源本地化](docs/community/Localization-Contributing.md)
