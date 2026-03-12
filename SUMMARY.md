@@ -29,5 +29,5 @@
 
 ## 贡献指南
 
-* [对 Wiki 进行贡献](docs/community/Contributing.md)
-* [社区资源本地化](docs/community/Localization-Contributing.md)
+* [对 Wiki 进行贡献](community-Contributing)
+* [社区资源本地化](community-Localization-Contributing)

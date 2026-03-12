@@ -52,8 +52,8 @@
 | ├─[技术栈](development-Tech-Stack)                      | ![50%](https://img.shields.io/badge/进度-50%25-yellow)        | 📝 编写中 | -        |
 | └─[构建指南](development-Building)                      | ![50%](https://img.shields.io/badge/进度-50%25-yellow)        | 📝 编写中 | -        |
 | **贡献指南**                                            |                                                             |           |          |
-| ├─[对 Wiki 进行贡献](./docs-community-Contributing)            | ![100%](https://img.shields.io/badge/进度-100%25-brightgreen) | ✅ 完成   | 2026-03  |
-| └─[社区资源本地化](./docs-community-Localization-Contributing) | ![100%](https://img.shields.io/badge/进度-100%25-brightgreen) | ✅ 完成   | 2026-03  |
+| ├─[对 Wiki 进行贡献](community-Contributing)            | ![100%](https://img.shields.io/badge/进度-100%25-brightgreen) | ✅ 完成   | 2026-03  |
+| └─[社区资源本地化](community-Localization-Contributing) | ![100%](https://img.shields.io/badge/进度-50%25-yellow)       | 📝 编写中 | -        |
 
 > **说明**: 进度 = 50% AI 生成 + 50% 人工审核 | ✅ 完成 | 🔄 进行中 | 📝 编写中
 
@@ -88,8 +88,8 @@
 
 ### 🤝 贡献指南
 
-- [对 Wiki 进行贡献](./docs-community-Contributing) - 如何参与 Wiki 编写和改进
-- [社区资源本地化](./docs-community-Localization-Contributing) - 为 Mod、整合包在 Curseforge/NexusMods 上的信息添加中文翻译
+- [对 Wiki 进行贡献](community-Contributing) - 如何参与 Wiki 编写和改进
+- [社区资源本地化](community-Localization-Contributing) - 为 Mod、整合包在 Curseforge/NexusMods 上的信息添加中文翻译
 
 ## 🤝 为 Wiki 做出贡献
 
@@ -108,7 +108,7 @@
 - 🌍 **翻译文档** - 帮助将文档翻译成其他语言
 - 🐛 **报告问题** - 在 Issues 中指出文档错误或不清楚的地方
 
-详细指南请参阅 [Wiki 贡献指南](./docs/community/Contributing)。
+详细指南请参阅 [Wiki 贡献指南](community-Contributing)。
 
 ## 🔗 链接
 
