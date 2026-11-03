@@ -11,15 +11,15 @@
 
 ## 功能文档
 
-* [实例管理](features-Instance-Management)
+* [游戏实例管理](features-Instance-Management)
 * [Mod 管理](features-Mod-Management)
 * [NexusMods 集成](features-NexusMods-Integration)
 * [Modpack 整合包](features-Modpack-Support)
 * [下载管理器](features-Download-Manager)
 * [SMAPI 管理](features-SMAPI-Management)
-* [主题系统](features-Theming)
+* [主题与外观](features-Theming)
 * [版本隔离](features-Version-Isolation)
-* [设置选项](features-Settings)
+* [设置与配置](features-Settings)
 
 ## 开发文档
 
