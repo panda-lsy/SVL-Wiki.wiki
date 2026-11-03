@@ -7,6 +7,7 @@
 - [安装指南](tutorials-Installation)
 - [初次使用](tutorials-Getting-Started)
 - [创建实例](tutorials-Creating-Instance)
+- [安装 Mods](tutorials-Installing-Mods)
 
 ## 📦 功能文档
 
