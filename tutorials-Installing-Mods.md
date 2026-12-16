@@ -2,7 +2,7 @@
 
 如何把 Mod 装进当前（或指定）游戏实例。界面以 Avalonia 为准。
 
-![启动页（Linux · v1.2.0.0）](image/avalonia/main.png)
+![启动页（Linux · v1.2.0.0）](docs/tutorials/image/avalonia/main.png)
 
 有实例后，启动页可进 **版本选择** / **版本设置**；帮助文案也会提到 **「Mod管理」** 快捷入口（无实例时该入口不可用）。
 
@@ -18,7 +18,7 @@
 
 ## 前置条件
 
-1. 已添加 **Base**，并有带 SMAPI 的实例（见 [创建游戏实例](./Creating-Instance)）。
+1. 已添加 **Base**，并有带 SMAPI 的实例（见 [创建游戏实例](tutorials-Creating-Instance)）。
 2. 启动页选中要玩的实例。
 3. 需要 Nexus 自动下载时： **设置 → 下载设置 → NexusMods 账户** 登录（不是旧文「设置 → NexusMods」独立顶栏）。
 
@@ -33,11 +33,11 @@
 
 ## 从 NexusMods / CurseForge
 
-![下载 · SMAPI 侧栏示意（Linux · v1.2.0.0）](image/avalonia/downloads.png)
+![下载 · SMAPI 侧栏示意（Linux · v1.2.0.0）](docs/tutorials/image/avalonia/downloads.png)
 
-![下载 · Mod 搜索（Linux · v1.2.0.0）](image/avalonia/mods.png)
+![下载 · Mod 搜索（Linux · v1.2.0.0）](docs/tutorials/image/avalonia/mods.png)
 
-Mod 搜索水印「输入 Mod 关键词」；含 **来源 / 版本 / 类型** 筛选（默认全部；ToolTip 分别为「来源筛选：全部/NexusMods/Curseforge」「游戏版本筛选：按兼容版本过滤」「类型筛选：按功能类别过滤」）与 **搜索** / **重置**；提示「来源：全部（每个来源最多展示 10 条）」。来源为「全部」时类型筛选禁用（hint「来源为“全部”时无法按类型筛选，请先选择 NexusMods 或 Curseforge」；浮窗见 [设置](../features/Settings)「浮窗通知」）；单来源时 hint「按当前来源筛选 Mod 类型」。未登录 Nexus 时条幅：「Nexus OAuth 登录已失效，请在设置页重新登录。」操作：**不再提示** / **本次使用期间不提示** / **去登录**。目录加载状态（`DownloadPageViewModel`）：热门「已加载 n 条热门 Mod」/「未获取到热门 Mod，请调整来源后重试」；关键词「已筛选得到 n 条 Mod」/「未找到匹配 Mod」；Modpack「第 a/b 页，共 n 条资源」/「已加载 n 条 Nexus 热门 Collection」/「未获取到 Nexus 热门 Collection，请稍后重试」/「已加载，暂无可展示资源」/「未找到匹配资源」；SSL 失败「资源加载失败：SSL/TLS 连接异常。请到“设置 -> 下载设置”启用代理并填写代理地址后重试。」；其它「资源加载失败: …」。空列表固定「暂无资源，可尝试搜索关键词」。
+Mod 搜索水印「输入 Mod 关键词」；含 **来源 / 版本 / 类型** 筛选（默认全部；ToolTip 分别为「来源筛选：全部/NexusMods/Curseforge」「游戏版本筛选：按兼容版本过滤」「类型筛选：按功能类别过滤」）与 **搜索** / **重置**；提示「来源：全部（每个来源最多展示 10 条）」。来源为「全部」时类型筛选禁用（hint「来源为“全部”时无法按类型筛选，请先选择 NexusMods 或 Curseforge」；浮窗见 [设置](features-Settings)「浮窗通知」）；单来源时 hint「按当前来源筛选 Mod 类型」。未登录 Nexus 时条幅：「Nexus OAuth 登录已失效，请在设置页重新登录。」操作：**不再提示** / **本次使用期间不提示** / **去登录**。目录加载状态（`DownloadPageViewModel`）：热门「已加载 n 条热门 Mod」/「未获取到热门 Mod，请调整来源后重试」；关键词「已筛选得到 n 条 Mod」/「未找到匹配 Mod」；Modpack「第 a/b 页，共 n 条资源」/「已加载 n 条 Nexus 热门 Collection」/「未获取到 Nexus 热门 Collection，请稍后重试」/「已加载，暂无可展示资源」/「未找到匹配资源」；SSL 失败「资源加载失败：SSL/TLS 连接异常。请到“设置 -> 下载设置”启用代理并填写代理地址后重试。」；其它「资源加载失败: …」。空列表固定「暂无资源，可尝试搜索关键词」。
 
 未配置游戏目录时黄条标题「未设置游戏安装目录」，说明以 `LocalizationService`「当前需要先配置实例中的游戏目录，下载与安装流程会使用该目录。」为准（OCR 偶见多一「才」字）；「探测结果: 未探测到游戏目录」+ **前往实例管理**。安装流程也可能弹出路径对话框：
 - **选择游戏路径**：说明「下载与安装需要有效的 Stardew Valley 目录。请先选择游戏目录。」；标签「游戏目录」；水印「选择或输入 Stardew Valley 安装目录」；**浏览** / **取消** / **确认**
@@ -49,11 +49,11 @@ Mod 搜索水印「输入 Mod 关键词」；含 **来源 / 版本 / 类型** �
 2. 搜索并打开详情，选文件版本。搜索态：「正在搜索...」/「已找到 n 条结果（第 p 页）」/「搜索失败: …」；热门「正在加载热门 Mod...」/失败「加载热门 Mod 失败: …」。
 3. 详情页（`ModDetailsPageView`，顶栏标题 **资源下载**；加载遮罩「正在加载详情...」）布局与状态：
    - 头区：来源/指标/时间 pill、「资源ID: …」、摘要；可选「本地化贡献者: …」；「状态: …」
-   - 操作：**转到来源**；语言切换 `EN` / `中`（`DisplayLanguageToggleText`）；**贡献本地化**（旁 **i** → 消息框标题「贡献本地化」，正文以「贡献本地化说明」起头：可跳转社区页补充中文译名与说明；有贡献者则附「当前资源的本地化贡献者：…」，否则「当前资源还没有人进行汉化贡献，欢迎前往贡献页面参与补充。」——与本地 Mod 详情窗内 **i** 文案不同，见 [社区资源本地化](../community/Localization-Contributing)）
+   - 操作：**转到来源**；语言切换 `EN` / `中`（`DisplayLanguageToggleText`）；**贡献本地化**（旁 **i** → 消息框标题「贡献本地化」，正文以「贡献本地化说明」起头：可跳转社区页补充中文译名与说明；有贡献者则附「当前资源的本地化贡献者：…」，否则「当前资源还没有人进行汉化贡献，欢迎前往贡献页面参与补充。」——与本地 Mod 详情窗内 **i** 文案不同，见 [社区资源本地化](community-Localization-Contributing)）
    - 「复制」区：**名称** / **ID**（普通资源）或 **尾链**（Collection，`CopyIdButtonText`）；状态「已复制名称」/「已复制ID」/「已复制尾链」/「当前环境不支持剪贴板」
    - 关系卡片（有数据才显示；标题旁「数量 n」；行按钮 **来源页**）：**前置 Mod（必需）**（空：「暂无前置 Mod」）、**相关 Mod**、**汉化 Mod**、**冲突 Mod**、**功能重叠 Mod**
    - **支持的游戏版本**（默认含「全部」）；**版本列表**（组可 **展开** / **收起**；空：「暂无可安装版本」；行标 `[游戏版本] 标题` + 文件名；可选大小/下载数/日期）
-   - 行按钮：动态安装文案（未装或无已装版本比对时「安装」；已装时按版本比较「升级」/「回退」/「重新安装」）+ **另存为**；已装目标再点安装可走 `ModUpdateConfirmDialog`（见 [Mod 管理](../features/Mod-Management)）
+   - 行按钮：动态安装文案（未装或无已装版本比对时「安装」；已装时按版本比较「升级」/「回退」/「重新安装」）+ **另存为**；已装目标再点安装可走 `ModUpdateConfirmDialog`（见 [Mod 管理](features-Mod-Management)）
    - `DetailsStatus`：「正在加载详情...」→「详情已加载」；失败「详情加载失败: …」；「CurseForge API 暂不可用（Cloudflare 拦截），请稍后重试或使用其他来源」；「Nexus OAuth 登录已失效，请前往设置页重新登录」；「Collection 版本列表获取失败，可改用 NXM Collection 链接导入下载」；「未识别资源来源，请从 NexusMods 或 Curseforge 搜索结果重新打开」；「已打开本地化贡献页面」/失败句；安装「已提交安装任务」/ SMAPI「已提交 SMAPI 安装任务」/「已取消{操作} Mod」；无地址「当前条目没有可用下载地址，请检查登录状态或改用来源页导入」；另存为「已提交另存为任务」/「当前条目没有可用下载地址，无法另存为」；浏览器「已在浏览器打开下载链接」/「当前条目不支持浏览器打开」；依赖「已打开依赖来源页」/「当前依赖没有可跳转来源」
 点详情行 **安装** 时，若尚未选定可用 SMAPI 目标，会先弹窗（**不是**常驻「切换安装目标」条）：
 
@@ -61,7 +61,7 @@ Mod 搜索水印「输入 Mod 关键词」；含 **来源 / 版本 / 类型** �
 |------|--------|------|
 | 未配置 `PreferredInstancePath` | `ModInstallTargetDialog` 标题「没有选择游戏版本，请选择」 | 说明含「继续安装…直接更新」；**确定** / **另存为** / **取消** |
 | 已选路径但是原版 / Mods 无效 | `InstanceSelectionDialog` 标题「选择要安装 Mod 的 SMAPI 实例」 | 固定文案「选择 Base 路径」；**取消** / **确认** |
-| 本地拖放 / Mod 管理「+」 | 标题「选择 Mod 安装目标」 | 说明略异（「后安装」）；详见 [Mod 管理](../features/Mod-Management) |
+| 本地拖放 / Mod 管理「+」 | 标题「选择 Mod 安装目标」 | 说明略异（「后安装」）；详见 [Mod 管理](features-Mod-Management) |
 
 选定后写入首选实例并把启动模式置为 SMAPI。取消状态见 Mod 管理页「下载页安装目标」。
 
@@ -84,7 +84,7 @@ Mod 搜索水印「输入 Mod 关键词」；含 **来源 / 版本 / 类型** �
 2. 用行内操作或底栏 **启用已选** / **禁用已选**  
 3. 筛选可只看启用/禁用
 
-详情见 [Mod 管理](../features/Mod-Management)。
+详情见 [Mod 管理](features-Mod-Management)。
 
 ## 更新
 
@@ -102,6 +102,6 @@ Mod 搜索水印「输入 Mod 关键词」；含 **来源 / 版本 / 类型** �
 
 ## 相关文档
 
-- [Mod 管理](../features/Mod-Management)
-- [NexusMods 集成](../features/NexusMods-Integration)
-- [版本隔离](../features/Version-Isolation)
+- [Mod 管理](features-Mod-Management)
+- [NexusMods 集成](features-NexusMods-Integration)
+- [版本隔离](features-Version-Isolation)

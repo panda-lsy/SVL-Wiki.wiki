@@ -4,7 +4,7 @@
 
 主界面示意（Linux · v1.2.0.0）：
 
-![启动页空状态（Linux · v1.2.0.0）](../tutorials/image/avalonia/main.png)
+![启动页空状态（Linux · v1.2.0.0）](docs/tutorials/image/avalonia/main.png)
 
 顶栏导航：**启动**、**下载**、**任务**、**设置**。
 
@@ -26,7 +26,7 @@
 | **Version（隔离实例）** | `Base/versions/<名>/`，独立 Mods / 常含独立 SMAPI |
 
 - Mods：**按实例隔离**
-- 存档：**共享**系统默认目录（见 [版本隔离](./Version-Isolation)）
+- 存档：**共享**系统默认目录（见 [版本隔离](features-Version-Isolation)）
 
 ## 进入版本选择
 
@@ -43,9 +43,9 @@
 
 ## 路径与卡片
 
-![版本选择 · 路径列表（Linux · v1.2.0.0）](../tutorials/image/avalonia/instances.png)
+![版本选择 · 路径列表（Linux · v1.2.0.0）](docs/tutorials/image/avalonia/instances.png)
 
-![添加实例对话框（Linux · v1.2.0.0）](../tutorials/image/avalonia/add-instance.png)
+![添加实例对话框（Linux · v1.2.0.0）](docs/tutorials/image/avalonia/add-instance.png)
 
 版本选择页（`InstancesPageView`）：
 
@@ -61,10 +61,10 @@
 
 ## 创建与导入
 
-详见 [创建游戏实例](../tutorials/Creating-Instance)。摘要：
+详见 [创建游戏实例](tutorials-Creating-Instance)。摘要：
 
 1. **添加** Base 文件夹（`GamePathSelectionDialog` 标题「添加实例」；说明「请输入实例目录路径」；标签「游戏目录」；水印「选择或输入 Stardew Valley 安装目录」；**浏览** / **取消** / **确认**）。失败状态：「目录无效：未检测到游戏核心文件」/「该目录已存在于实例列表」。  
-2. 下载/拖入 **SMAPI** → 命名（`InstanceNameDialog`；标题见 [SMAPI 管理](./SMAPI-Management)；重名「实例名称已存在: {名}」；其余校验见 `InstanceNameValidator`）→ 生成 Versions 实例  
+2. 下载/拖入 **SMAPI** → 命名（`InstanceNameDialog`；标题见 [SMAPI 管理](features-SMAPI-Management)；重名「实例名称已存在: {名}」；其余校验见 `InstanceNameValidator`）→ 生成 Versions 实例  
 3. **导入整合包** 或下载页安装整合包  
 
 无「启用隔离」勾选；隔离为默认产物。
@@ -75,9 +75,9 @@
 |------|----------|
 | **概览** | 卡片 **版本信息**（原版/SMAPI 版本；无 SMAPI 时「当前为原版，自动安装页可执行 SMAPI 安装/切换流程」）；**个性化**（**更改图标**、**版本名称**、**版本描述**、**收藏实例**、**保存个性化**）；**快捷方式**（「版本文件夹」「存档文件夹」→`ApplicationData/StardewValley/Saves`、「Mod 文件夹」）；**高级管理**（警告「危险操作区域：以下操作不可逆，请谨慎操作」；**删除当前版本** 确认「确认删除版本」：「确定要删除当前版本目录吗？\n\n{路径}\n\n目录会移入系统回收站，之后仍可恢复。」；**卸载 Base SMAPI** 确认「确认卸载 Base SMAPI」：「将当前 Base 路径下的 SMAPI 可执行文件移入回收站，并保留你的 Mods。是否继续？」；「Base 版本不可删除，仅可卸载其 SMAPI」；删除成功「当前版本已删除，已切换到 Base 版本」/「当前版本已移除，正在后台清理目录，已切换到 Base 版本」/「当前版本已移除，图标文件仍被占用，已安排重启后清理，已切换到 Base 版本」；失败「删除版本失败: …」；卸载成功「Base SMAPI 已卸载」；「当前实例不是可卸载的 Base SMAPI 实例」/「当前实例目录不可用」/「卸载 Base SMAPI 失败: …」；「已切换到 SMAPI 启动模式」/「当前无需切换到 SMAPI」） |
 | **自动安装** | 卡片 **安装选项** → **安装 / 更改 SMAPI**（指引：安装将覆盖当前版本）；已装 SMAPI 但未切入口时：**切换到 SMAPI** 黄条；进度「正在安装 SMAPI...」 |
-| **Mod管理**（无空格，`VersionSettings.Nav.ModManage`） | 见 [Mod 管理](./Mod-Management) |
+| **Mod管理**（无空格，`VersionSettings.Nav.ModManage`） | 见 [Mod 管理](features-Mod-Management) |
 | **设置** | 窗口标题、启动参数、Steam 大厅、Steam 启动参数覆写；**无隔离开关** |
-| **导出** | 见 [Modpack 整合包](./Modpack-Support)；清单默认不含 Mod 本体 |
+| **导出** | 见 [Modpack 整合包](features-Modpack-Support)；清单默认不含 Mod 本体 |
 
 ### 更改图标（`IconPickerDialog`）
 
@@ -136,7 +136,7 @@
 
 ## 相关文档
 
-- [版本隔离](./Version-Isolation)
-- [创建游戏实例](../tutorials/Creating-Instance)
-- [SMAPI 管理](./SMAPI-Management)
-- [设置与配置](./Settings)
+- [版本隔离](features-Version-Isolation)
+- [创建游戏实例](tutorials-Creating-Instance)
+- [SMAPI 管理](features-SMAPI-Management)
+- [设置与配置](features-Settings)

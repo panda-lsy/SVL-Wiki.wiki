@@ -4,7 +4,7 @@
 
 界面文案以 Avalonia 本地化与 axaml 为准。
 
-![启动页（Linux · v1.2.0.0）](image/avalonia/main.png)
+![启动页（Linux · v1.2.0.0）](docs/tutorials/image/avalonia/main.png)
 
 顶栏：**启动** / **下载** / **任务** / **设置**。创建前先经 **版本选择** 添加路径。
 
@@ -26,17 +26,17 @@
 |------|------|
 | **Base** | 传统安装的游戏目录（Steam/GOG 等） |
 | **Versions / 隔离实例** | `Base/versions/<名称>/`，独立 Mods 与运行时 |
-| **存档** | **各实例共享**系统默认存档；详见 [版本隔离](../features/Version-Isolation) |
+| **存档** | **各实例共享**系统默认存档；详见 [版本隔离](features-Version-Isolation) |
 
 > **没有「启用版本隔离」开关**（CHANGELOG 1.1.8.2）。装 SMAPI / 整合包时默认写入 `versions`。
 
 ## 添加 Base（版本选择）
 
-![版本选择 · 路径列表（Linux · v1.2.0.0）](image/avalonia/instances.png)
+![版本选择 · 路径列表（Linux · v1.2.0.0）](docs/tutorials/image/avalonia/instances.png)
 
 空状态左栏「路径列表」：「当前未探测到可用路径，可通过下方按钮手动添加」；右栏「选择启动版本」：「请从左侧选择一个游戏路径…」。路径操作：**添加**、**导入整合包**、**刷新**、**打开文件夹**（无路径时禁用）。底栏可出现「未发现本机实例，可手动添加」。
 
-![添加实例对话框（Linux · v1.2.0.0）](image/avalonia/add-instance.png)
+![添加实例对话框（Linux · v1.2.0.0）](docs/tutorials/image/avalonia/add-instance.png)
 
 对话框标题 **「添加实例」**；说明「请输入实例目录路径」；字段 **游戏目录**（水印「选择或输入 Stardew Valley 安装目录」）+ **浏览** / **取消** / **确认**。无效目录状态「目录无效：未检测到游戏核心文件」；已在列表「该目录已存在于实例列表」；成功「已添加实例: {名}」。路径/实例操作状态（`InstancesPageViewModel`）：空列表「未发现本机实例，可手动添加」；探测「已发现 n 个路径，m 个版本实例」；选路径「已选择路径：{名}，共 n 个版本实例」；选实例「已选择实例: {名} ({来源})」；「正在打开版本设置: {名}」；「已收藏实例: {名}」/「已取消收藏: {名}」；「当前路径不可用，无法打开文件夹」；「已打开路径: {路径}」/「打开路径失败，请检查系统权限」；「路径已重命名为: {名}」；「已刷新路径信息: {名}」/「刷新失败，路径不可用: {名}」；「已移除路径: {名}」；「正在进入整合包导入流程」。
 
@@ -53,7 +53,7 @@
 
 ## 方法一：安装 SMAPI 创建实例
 
-![下载 · SMAPI（Linux · v1.2.0.0）](image/avalonia/smapi.png)
+![下载 · SMAPI（Linux · v1.2.0.0）](docs/tutorials/image/avalonia/smapi.png)
 
 
 适合：从 Base **新建**隔离 SMAPI 实例。
@@ -72,7 +72,7 @@
 2. 打开 SMAPI 相关条目/详情（旧图 `SMAPI.png` / `SMAPIList.png`）。
 3. 选兼容游戏版本的 SMAPI → **「安装」**。
 4. 选择 **Base 路径**（对话框只列 Base，过滤隔离子目录）→ 确认。
-5. 输入 **实例名称**（对话框标题常见「输入 SMAPI 实例名称」或「输入SMAPI实例名称」；将作为 `versions/<名称>` 文件夹名；校验规则见 [SMAPI 管理](../features/SMAPI-Management)）→ 确认。
+5. 输入 **实例名称**（对话框标题常见「输入 SMAPI 实例名称」或「输入SMAPI实例名称」；将作为 `versions/<名称>` 文件夹名；校验规则见 [SMAPI 管理](features-SMAPI-Management)）→ 确认。
 6. 在 **「任务」** 页看进度。
 
 也可把官方 SMAPI zip **拖入窗口**，再走命名与路径确认。
@@ -81,7 +81,7 @@
 
 ## 方法二：导入整合包
 
-![下载 · Modpack 搜索（Linux · v1.2.0.0）](image/avalonia/modpack.png)
+![下载 · Modpack 搜索（Linux · v1.2.0.0）](docs/tutorials/image/avalonia/modpack.png)
 
 > 上图为导航 **下载 → Modpack**。版本选择 **「导入整合包」** 会跳到该搜索页（不是文件选择器）。本地 zip/7z/cfmodpack 请 **拖入窗口**（或源码中的 `ImportModpackFromFile`/`PickModpackFileAsync`，主窗口 axaml **未见**对应按钮绑定）。
 
@@ -162,7 +162,7 @@
 
 ## 相关文档
 
-- [版本隔离](../features/Version-Isolation)
-- [游戏实例管理](../features/Instance-Management)
-- [Mod 管理](../features/Mod-Management)
-- [Modpack 整合包](../features/Modpack-Support)
+- [版本隔离](features-Version-Isolation)
+- [游戏实例管理](features-Instance-Management)
+- [Mod 管理](features-Mod-Management)
+- [Modpack 整合包](features-Modpack-Support)

@@ -43,7 +43,7 @@
 | `ShowLocalModDetailDialogAsync` | `LocalModDetailDialog` | 本地 Mod 详情 |
 | `BrowseFolderPathAsync` / `BrowseFilePathAsync` / `SaveFilePathAsync` | 系统选择器 | 调用方 title |
 
-另有 axaml：`DownloadProgressDialog`、`UpdateCompleteDialog`——**不**经上表 Show 方法挂到 Avalonia 主流程（见 [设置](../features/Settings)、[下载管理器](../features/Download-Manager)）。勿另开 `Dialogs.md`；功能页已写清的具体正文以功能页为准。
+另有 axaml：`DownloadProgressDialog`、`UpdateCompleteDialog`——**不**经上表 Show 方法挂到 Avalonia 主流程（见 [设置](features-Settings)、[下载管理器](features-Download-Manager)）。勿另开 `Dialogs.md`；功能页已写清的具体正文以功能页为准。
 
 
 ## 贡献类型
@@ -53,7 +53,7 @@ Wiki 接受以下几种类型的贡献：
 | 贡献类型                 | 说明                                                       | 相关文档                                   |
 | ------------------------ | ---------------------------------------------------------- | ------------------------------------------ |
 | **Wiki 内容贡献**  | 改进文档、添加教程、修复错误                               | 本文档                                     |
-| **社区资源本地化** | 为 Mod、整合包在 Curseforge/NexusMods 上的信息添加中文翻译 | [本地化贡献指南](./Localization-Contributing) |
+| **社区资源本地化** | 为 Mod、整合包在 Curseforge/NexusMods 上的信息添加中文翻译 | [本地化贡献指南](community-Localization-Contributing) |
 
 ## 官方文档渠道
 
@@ -82,7 +82,7 @@ SVL-Wiki 的 main 是唯一文档来源。GitHub Actions 的原生 Wiki 同步�
 | 改进文档结构             | ⭐⭐⭐ 较难 | 熟悉项目的用户  |
 | **社区资源本地化** | ⭐⭐ 中等   | 熟悉 Mod 的用户 |
 
-> 📚 **社区资源本地化**：为 Mod、整合包添加中文翻译，详见 [本地化贡献指南](./Localization-Contributing)。
+> 📚 **社区资源本地化**：为 Mod、整合包添加中文翻译，详见 [本地化贡献指南](community-Localization-Contributing)。
 
 ## 快速开始
 
@@ -280,7 +280,7 @@ npm run docs:build
 - [SVL Wiki 仓库](https://github.com/panda-lsy/SVL-Wiki)
 - [Markdown 指南](https://www.markdownguide.org/)
 - [GitHub Markdown 文档](https://docs.github.com/cn/github/writing-on-github)
-- [社区资源本地化贡献指南](./Localization-Contributing)
+- [社区资源本地化贡献指南](community-Localization-Contributing)
 
 ---
 

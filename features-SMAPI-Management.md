@@ -18,7 +18,7 @@ SMAPI（Stardew Modding API）是星露谷主流 Mod 加载器。SVL 负责下�
 
 ## 安装入口
 
-![下载 · SMAPI（Linux · v1.2.0.0）](../tutorials/image/avalonia/smapi.png)
+![下载 · SMAPI（Linux · v1.2.0.0）](docs/tutorials/image/avalonia/smapi.png)
 
 下载类别 **SMAPI** 主区标题「搜索 SMAPI」；水印「输入关键词」；状态「已准备 n 个来源卡片」/「SMAPI 来源卡片加载失败」（实机常见 3 张：GitHub / NexusMods / Curseforge）。
 
@@ -28,15 +28,15 @@ SMAPI（Stardew Modding API）是星露谷主流 Mod 加载器。SVL 负责下�
 | 拖放 | 将 SMAPI 官方 zip 拖入窗口 |
 | 版本设置 | **自动安装**（侧栏文案）→ 卡片 **「安装选项」** → **「安装 / 更改 SMAPI」**；指引「点击上方按钮可以选择并安装不同版本的 SMAPI。安装将覆盖当前版本。」；进度「正在安装 SMAPI...」。若路径已装 SMAPI 但当前仍为原版入口：黄条「检测到该路径已安装SMAPI，切换到SMAPI版本以启用Mod管理功能。」+ **切换到 SMAPI**（此时安装按钮禁用） |
 
-创建实例完整步骤见 [创建游戏实例](../tutorials/Creating-Instance)。
+创建实例完整步骤见 [创建游戏实例](tutorials-Creating-Instance)。
 
 ## 安装来源
 
-![SMAPI 详情 · 资源下载（Linux · v1.2.0.0）](../tutorials/image/avalonia/smapi-detail.png)
+![SMAPI 详情 · 资源下载（Linux · v1.2.0.0）](docs/tutorials/image/avalonia/smapi-detail.png)
 
 详情页（`ModDetailsPageView`）标题 **资源下载**（实机 GitHub 卡示例可见「资源ID: …」与「状态: 详情已加载」）：
 
-- 操作：**转到来源**、语言切换（`EN` / `中`）、**贡献本地化**（旁 **i** → 标题「贡献本地化」+「贡献本地化说明…」正文，见 [安装 Mods](../tutorials/Installing-Mods)）、「复制」区 **名称** / **ID**（Collection 为 **尾链**）；可选「本地化贡献者: …」
+- 操作：**转到来源**、语言切换（`EN` / `中`）、**贡献本地化**（旁 **i** → 标题「贡献本地化」+「贡献本地化说明…」正文，见 [安装 Mods](tutorials-Installing-Mods)）、「复制」区 **名称** / **ID**（Collection 为 **尾链**）；可选「本地化贡献者: …」
 - 关系卡片（有数据才显示）：**前置 Mod（必需）**（空：「暂无前置 Mod」）、**相关 Mod**、**汉化 Mod**、**冲突 Mod**、**功能重叠 Mod**；行 **来源页**
 - **支持的游戏版本** 筛选（含「全部」）；**版本列表**（组 **展开** / **收起**；空时「暂无可安装版本」）
 - 示例文件行：`SMAPI-4.5.2-installer-double-zipped.zip`、`SMAPI-4.5.2-installer.zip`，每行动态安装文案（「安装」/「升级」/「回退」/「重新安装」）/ **另存为**（无地址时状态「当前条目没有可用下载地址，无法另存为」；成功「已提交另存为任务」）
@@ -90,6 +90,6 @@ SMAPI（Stardew Modding API）是星露谷主流 Mod 加载器。SVL 负责下�
 
 ## 相关文档
 
-- [创建游戏实例](../tutorials/Creating-Instance)
-- [版本隔离](./Version-Isolation)
-- [Mod 管理](./Mod-Management)
+- [创建游戏实例](tutorials-Creating-Instance)
+- [版本隔离](features-Version-Isolation)
+- [Mod 管理](features-Mod-Management)

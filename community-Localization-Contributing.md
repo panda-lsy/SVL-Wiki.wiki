@@ -36,13 +36,13 @@
 
 ### 1. 确认资源
 
-![1ST](image/Localization-Contributing/1st.png)
+![1ST](docs/community/image/Localization-Contributing/1st.png)
 
 - 选择平台（NexusMods/Curseforge/Unique ID）和资源类型（Mod / 整合包（Modpack） / 合集（Collection））
 - 填写资源 ID 或尾链（NexusMods 的 Collection 链接，如 `https://www.nexusmods.com/games/stardewvalley/collections/tckf0m`，其尾链为 ``tckf0m``）
 - 可以填写你作为贡献者的昵称，在后续提交成功并并入仓库后，你会在 SVL 启动器内对应的资源下载页面看到你的大名！
 
-  ![contributor.png](image/Localization-Contributing/contributor.png)
+  ![contributor.png](docs/community/image/Localization-Contributing/contributor.png)
 - 点击"确定并加载信息"按钮获取平台原始信息与仓库现有内容
 
 Avalonia 两处 **i** 说明文案不同，勿混用：
@@ -51,15 +51,15 @@ Avalonia 两处 **i** 说明文案不同，勿混用：
 
 点 **贡献本地化** 本身会打开贡献页并尽量预填 Unique ID / 标题 / 描述。网页端仍可手动选平台与 ID。
 
-![faster1.png](image/Localization-Contributing/faster1.png)
+![faster1.png](docs/community/image/Localization-Contributing/faster1.png)
 
-![faster2.png](image/Localization-Contributing/faster2.png)
+![faster2.png](docs/community/image/Localization-Contributing/faster2.png)
 
 ### 2.完善内容
 
 #### 信息对照
 
-![2nd](image/Localization-Contributing/2nd.png)
+![2nd](docs/community/image/Localization-Contributing/2nd.png)
 
 根据对照信息填写以下内容：
 
@@ -72,7 +72,7 @@ Avalonia 两处 **i** 说明文案不同，勿混用：
 
 对于 Mod 类型的资源，你还可以配置以下关系（其中，Mod 名称可以在选择平台，输入 Mod ID 后自动补全）：
 
-![3rd.png](image/Localization-Contributing/3rd.png)
+![3rd.png](docs/community/image/Localization-Contributing/3rd.png)
 
 | 关系类型           | 说明                                    |
 | ------------------ | --------------------------------------- |
@@ -82,7 +82,7 @@ Avalonia 两处 **i** 说明文案不同，勿混用：
 
 #### 附加信息
 
-![4th](image/Localization-Contributing/4th.png)
+![4th](docs/community/image/Localization-Contributing/4th.png)
 
 附加信息为该资源的官方页面链接，如 CurseForge 或 NexusMods 页面（一般会自动补全）
 
@@ -92,7 +92,7 @@ Avalonia 两处 **i** 说明文案不同，勿混用：
 
 用于检查提交的目标仓库（默认为 [panda-lsy/StardewValley-Community-Localization](https://github.com/panda-lsy/StardewValley-Community-Localization)，不可更改）
 
-![5th](image/Localization-Contributing/5th.png)
+![5th](docs/community/image/Localization-Contributing/5th.png)
 
 其中，GitHub 提交用户名与 GitHub 提交邮箱可以填写自己的昵称和联系邮箱（可选），也可以匿名贡献，信息会作为 PR（Pull Request）的内容一并提交，便于后续的维护者与你联系，进行汉化工作的交流。
 
@@ -100,17 +100,17 @@ Avalonia 两处 **i** 说明文案不同，勿混用：
 
 一般后端的 GitHub PR 提交机器人是可以连接的。如果出现问题，请联系[维护者](mailto:shengxia23@hainnu.edu.cn)。
 
-![check](image/Localization-Contributing/check.png)
+![check](docs/community/image/Localization-Contributing/check.png)
 
 #### 对数据进行预览
 
-![preview](image/Localization-Contributing/preview.png)
+![preview](docs/community/image/Localization-Contributing/preview.png)
 
 通过表单填写的数据会自动生成为 `.json` 文件，用于规范化存储。
 
 - 点击「预览数据」预览生成的 JSON 数据，可以进行检查（若仓库已有 JSON 数据，可以进行对照检查）：
 
-  ![check2.png](image/Localization-Contributing/check2.png)
+  ![check2.png](docs/community/image/Localization-Contributing/check2.png)
 
   - `zh-CN` 字段是否正确规范；
   - 若填写贡献者昵称， `contributor` 字段是否保留你的信息；
@@ -118,14 +118,14 @@ Avalonia 两处 **i** 说明文案不同，勿混用：
 
 #### 恭喜提交！
 
-![submit1.png](image/Localization-Contributing/submit1.png)
+![submit1.png](docs/community/image/Localization-Contributing/submit1.png)
 
 当点击「 GitHub App 创建 PR」后，后端会自动将生成的 JSON 文件进行处理，然后交给 SVL 机器人（SVL-Bot）自动代提交。
-![submit2.png](image/Localization-Contributing/submit2.png)
+![submit2.png](docs/community/image/Localization-Contributing/submit2.png)
 
 当生成完毕后，可以「跳转到 PR 页面 」查看你刚刚提交的汉化成果（可能需要科学上网）。
 
-![success.png](image/Localization-Contributing/success.png)
+![success.png](docs/community/image/Localization-Contributing/success.png)
 
 这样就代表着已经将成果提交，只需要等待维护者审核并并入仓库，就完成了！
 
@@ -204,7 +204,7 @@ Avalonia 两处 **i** 说明文案不同，勿混用：
 
 ## 返回
 
-← [返回贡献指南](./Contributing)
+← [返回贡献指南](community-Contributing)
 
 ## 相关仓库
 

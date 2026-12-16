@@ -4,7 +4,7 @@ Avalonia 主入口是导航 **「任务」**（`Nav.Tasks`），列表 + 详情�
 
 源码：`TaskStatusPageView.axaml`、`DownloadManagerWindow.axaml`（标注「兼容旧视图入口」）、`MainWindowViewModel` 任务红点逻辑。
 
-![下载页侧栏与任务摘要（Linux · v1.2.0.0）](../tutorials/image/avalonia/downloads.png)
+![下载页侧栏与任务摘要（Linux · v1.2.0.0）](docs/tutorials/image/avalonia/downloads.png)
 
 > 上图为导航 **「下载」**（侧栏含进行中/历史任务摘要）。完整 **「任务」** 页空状态（`TaskStatusPageView.axaml`）：标题 **任务列表**；计数硬编码 **进行中:** / **历史已完成:**（`notes.txt` OCR 偶见「运行中」，以 axaml「进行中」为准）；**清空已完成**（空时禁用）；正文「当前没有任务」+「去下载页发起任务后，这里会实时显示进度。」+ **前往下载**（本批未单独存 tasks 截图）。
 
@@ -67,7 +67,7 @@ Avalonia 主入口是导航 **「任务」**（`Nav.Tasks`），列表 + 详情�
   - **打开来源**：`RequiresManualAction` 且 URL 为 http(s)
   - **选择文件并安装**：手动来源且状态为失败 / 已跳过 / 待处理
   - **跳过可选 Mod**：**仅** `Optional && NeedsDecision`（不是任意「待处理」）
-- **建议操作**（`AdviceTitle` + 条目，见下节）；有冲突时 **安装冲突预览**；真正覆盖前可弹 `ConflictResolutionDialog`（见 [Mod 管理](./Mod-Management#安装冲突对话框conflictresolutiondialog)）
+- **建议操作**（`AdviceTitle` + 条目，见下节）；有冲突时 **安装冲突预览**；真正覆盖前可弹 `ConflictResolutionDialog`（见 [Mod 管理](features-Mod-Management#安装冲突对话框conflictresolutiondialog)）
 - 日志区标题 **任务日志**：**复制** / **清空**。反馈：「已清空任务日志」；「暂无日志可复制」；「已复制 n 条日志到剪贴板」；「剪贴板不可用，无法复制日志」
 
 空列表文案：「当前没有任务」→ **「前往下载」**。**清空已完成** 启用条件：`FinishedTasksCount > 0`（转发 `DownloadPage.ClearCompletedTasksCommand`）。
@@ -96,7 +96,7 @@ Avalonia 主入口是导航 **「任务」**（`Nav.Tasks`），列表 + 详情�
 | Mod 管理 **批量更新** | 入队下载 |
 | 拖放安装 | 可能进入安装任务流 |
 
-无有效游戏路径时，下载主区黄条标题 **未设置游戏安装目录**（`Download.Path.WarningTitle`）；说明「当前需要先配置实例中的游戏目录，下载与安装流程会使用该目录。」（`WarningDescription`）→ 按钮 **前往实例管理**（`GoInstance`）；探测前缀「探测结果: 」（`HintPrefix`）。若流程需要选目录：对话框「选择游戏路径」（说明「下载与安装需要有效的 Stardew Valley 目录。请先选择游戏目录。」；标签「游戏目录」+ **浏览**）→ 无效则状态「选择的目录无效：未检测到游戏核心文件」→「确认游戏路径」（正文「请确认此目录为 Stardew Valley 安装目录。确认后将作为下载与安装目标路径。」；按钮 **确认使用此路径**，写入 `PreferredInstancePath`）；详情见 [安装 Mods](../tutorials/Installing-Mods)。
+无有效游戏路径时，下载主区黄条标题 **未设置游戏安装目录**（`Download.Path.WarningTitle`）；说明「当前需要先配置实例中的游戏目录，下载与安装流程会使用该目录。」（`WarningDescription`）→ 按钮 **前往实例管理**（`GoInstance`）；探测前缀「探测结果: 」（`HintPrefix`）。若流程需要选目录：对话框「选择游戏路径」（说明「下载与安装需要有效的 Stardew Valley 目录。请先选择游戏目录。」；标签「游戏目录」+ **浏览**）→ 无效则状态「选择的目录无效：未检测到游戏核心文件」→「确认游戏路径」（正文「请确认此目录为 Stardew Valley 安装目录。确认后将作为下载与安装目标路径。」；按钮 **确认使用此路径**，写入 `PreferredInstancePath`）；详情见 [安装 Mods](tutorials-Installing-Mods)。
 
 下载页侧栏标题「下载类别」（实机）：**游戏本体**（副文案「SteamCMD 登录下载」，axaml 硬编码）、**SMAPI**（`Download.Category.SmapiSub`「模组启动器」）、**Mod**（「单个模组」）、**Modpack**（「整合包」）。侧栏下方任务摘要标题 **进行中的任务** / **历史任务**（`Download.ActiveTasks` / `Download.HistoryTasks`）；空态「当前无进行中任务」/「当前无历史任务」。进行中行操作（Localization，有条件显示）：**取消** / **重试** / **打开报告**（文案键 `Download.Task.Cancel/Retry/OpenReport`——此处 **取消** 不等于任务页 **取消任务**）。历史行另可有 **打开备份** / **复制失败明细** / **打开重试报告**（`OpenBackup` / `CopyFailed` / `OpenRetryReport`）。点任务名可 `SelectTask` 跳到导航 **任务** 详情。切换类别状态栏：「通过 SteamCMD 登录并下载游戏本体（支持历史版本）」/「可搜索并安装 SMAPI」/「可搜索并安装 Mod」/「可导入或下载 Modpack」。列表标题「SMAPI 资源列表」/「Mod 资源列表」/「Modpack 资源列表」。Mod 搜索水印「输入 Mod 关键词」。VM 另有 `Download.Nxm.*` / `Download.Url.*` / `Download.Modpack.Url*` / `Download.Search.SelectFirst`（「选择首条结果」）等文案，现行 `DownloadPageView.axaml` **未见**对应粘贴卡片或「选择首条结果」按钮——勿写下载页必有这些控件。外挂入队提示「SMAPI 安装任务已创建: {名}」；通用「已加入队列」。
 
@@ -121,7 +121,7 @@ Avalonia 另有 `DownloadProgressDialog`（默认标题「下载进度」；进�
 
 ## 相关设置
 
-**设置 → 下载设置**：缓存目录、代理、下载并发、检测并发、Nexus 账户、NXM 协议注册、缓存清理、**接管下载**（http/https 另存为）等。详见 [设置与配置](./Settings)。
+**设置 → 下载设置**：缓存目录、代理、下载并发、检测并发、Nexus 账户、NXM 协议注册、缓存清理、**接管下载**（http/https 另存为）等。详见 [设置与配置](features-Settings)。
 
 ## 与旧 Wiki 差异
 
@@ -134,6 +134,6 @@ Avalonia 另有 `DownloadProgressDialog`（默认标题「下载进度」；进�
 
 ## 相关文档
 
-- [NexusMods 集成](./NexusMods-Integration)
-- [安装 Mods](../tutorials/Installing-Mods)
-- [Modpack 整合包](./Modpack-Support)
+- [NexusMods 集成](features-NexusMods-Integration)
+- [安装 Mods](tutorials-Installing-Mods)
+- [Modpack 整合包](features-Modpack-Support)

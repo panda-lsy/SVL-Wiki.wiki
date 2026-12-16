@@ -100,7 +100,7 @@ sh scripts/package-linux-deb.sh <Linux ZIP> <输出目录> 1.2.0.0
 
 - 默认输出目录：`artifacts/`（可用 `-OutputDirectory` 覆盖）。
 - 命名大致：`SVL_v{版本}_{config}_{platform}_{arch}.{ext}`；DEB 为 `svl-launcher_*_amd64.deb`。
-- **自包含**还可能生成 `SVL.Desktop_v{版本}_{Debug|Release}.exe`：给**旧版更新器**用的单文件 EXE，不是新用户主安装包。详见 [安装指南](../tutorials/Installation#旧版-exe--更新器兼容)。
+- **自包含**还可能生成 `SVL.Desktop_v{版本}_{Debug|Release}.exe`：给**旧版更新器**用的单文件 EXE，不是新用户主安装包。详见 [安装指南](tutorials-Installation#旧版-exe--更新器兼容)。
 - 轻量包**不能**当作旧版直接更新文件。
 - macOS：DMG 含 app 与 Applications 链接；当前多为临时 ad-hoc 签名，正式分发需 Developer ID + 公证。
 - SteamCMD：按系统拉官方包；Apple 芯片上官方 macOS SteamCMD 启动包为 Intel，可能需要 Rosetta 2。来源：`README.md`。
@@ -127,6 +127,6 @@ sh scripts/package-linux-deb.sh <Linux ZIP> <输出目录> 1.2.0.0
 
 ## 相关文档
 
-- [项目结构](./Project-Structure)
-- [技术栈](./Tech-Stack)
-- [贡献指南](../community/Contributing)
+- [项目结构](development-Project-Structure)
+- [技术栈](development-Tech-Stack)
+- [贡献指南](community-Contributing)

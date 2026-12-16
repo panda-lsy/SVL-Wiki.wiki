@@ -1,6 +1,6 @@
 > **归档说明（2026-11-04）**
 > 本页为 WPF / 旧初次使用稿，已不再链入 SUMMARY / 侧栏。
-> 请改看 [初次使用](../tutorials/Getting-Started.md)。
+> 请改看 [初次使用](tutorials-Getting-Started)。
 > 内容可能含过时菜单名与 Windows 限定表述，仅供对照。
 
 # 初次使用
@@ -23,7 +23,7 @@ SVL 的主界面分为几个部分：
   * 左侧栏
   * 右侧栏
 
-![主界面](image/Getting-Started/main.png)
+![主界面](docs/tutorials/image/Getting-Started/main.png)
 
 ### 顶部导航栏
 
@@ -47,7 +47,7 @@ SVL 的主界面分为几个部分：
 
 如果自动检测失败，可以手动选择游戏路径：
 
-1. 进入 **「启动 (主页面)」** → **「版本选择」![版本选择](image/Getting-Started/paths.png)**
+1. 进入 **「启动 (主页面)」** → **「版本选择」![版本选择](docs/tutorials/image/Getting-Started/paths.png)**
 2. 点击 **「添加或导入」** 下方的 **「添加」**
 3. 找到 Stardew Valley 安装目录（可在文件夹右侧的输入框直接粘贴绝对路径）
 4. 选择包含 `Stardew Valley.exe` 的文件夹
@@ -82,8 +82,8 @@ SVL 支持从多个 Mod 社区下载 Mod、SMAPI 与整合包，包括 **Nexus M
 
 #### 配置步骤
 
-1. 进入 **「设置」** → **「下载源配置」** → **「登录 NexusMods」**![NexusMods](image/Getting-Started/Nexus.png)
-2. 点击 **「登录 NexusMods」** 按钮![登录NexusMods](image/Getting-Started/loginNeuxs.png)
+1. 进入 **「设置」** → **「下载源配置」** → **「登录 NexusMods」**![NexusMods](docs/tutorials/image/Getting-Started/Nexus.png)
+2. 点击 **「登录 NexusMods」** 按钮![登录NexusMods](docs/tutorials/image/Getting-Started/loginNeuxs.png)
 3. 使用浏览器完成 OAuth 授权
 4. 授权成功后自动返回 SVL
 
@@ -102,7 +102,7 @@ SVL 支持从多个 Mod 社区下载 Mod、SMAPI 与整合包，包括 **Nexus M
 
 #### 配置步骤
 
-1. 进入 **「设置」** → **「下载源配置」![CurseforgeAPI](image/Getting-Started/CurseforgeAPI.png)**
+1. 进入 **「设置」** → **「下载源配置」![CurseforgeAPI](docs/tutorials/image/Getting-Started/CurseforgeAPI.png)**
 2. 如有账号，直接点击[获取 Curseforge API Key](https://console.curseforge.com/?#/api-keys)
 3. 将获取到的 API Key 填入输入框，并点击测试。正常会返回 "API Key 有效"
 
@@ -122,8 +122,8 @@ SVL 支持从多个 Mod 社区下载 Mod、SMAPI 与整合包，包括 **Nexus M
 
 ### 启动方式
 
-1. 在版本选择找到你的实例卡片![版本选择](image/Getting-Started/paths.png)
-2. 点击切换，并返回到主界面。![主界面](image/Getting-Started/main.png)
+1. 在版本选择找到你的实例卡片![版本选择](docs/tutorials/image/Getting-Started/paths.png)
+2. 点击切换，并返回到主界面。![主界面](docs/tutorials/image/Getting-Started/main.png)
 3. 点击 **「启动游戏」** 按钮
 
 ### 启动模式
@@ -147,6 +147,6 @@ SVL 支持从多个 Mod 社区下载 Mod、SMAPI 与整合包，包括 **Nexus M
 
 ## 下一步
 
-- [创建游戏实例](./Creating-Instance) - 学习如何创建和管理实例
-- [安装 Mod](./Installing-Mods) - 学习如何安装和管理 Mod
-- [创建整合包](../features/Modpack-Support)
+- [创建游戏实例](tutorials-Creating-Instance) - 学习如何创建和管理实例
+- [安装 Mod](tutorials-Installing-Mods) - 学习如何安装和管理 Mod
+- [创建整合包](features-Modpack-Support)

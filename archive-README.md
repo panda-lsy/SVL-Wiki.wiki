@@ -4,4 +4,4 @@
 
 | 文件 | 说明 |
 |------|------|
-| [Getting-Started-Old.md](./Getting-Started-Old.md) | 旧初次使用（WPF 截图/文案）；现用 [初次使用](../tutorials/Getting-Started.md) |
+| [Getting-Started-Old.md](archive-Getting-Started-Old) | 旧初次使用（WPF 截图/文案）；现用 [初次使用](tutorials-Getting-Started) |

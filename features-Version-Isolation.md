@@ -111,7 +111,7 @@ CHANGELOG：
 
 ## 相关文档
 
-- [创建游戏实例](../tutorials/Creating-Instance)
-- [游戏实例管理](./Instance-Management)
-- [SMAPI 管理](./SMAPI-Management)
-- [设置与配置](./Settings)
+- [创建游戏实例](tutorials-Creating-Instance)
+- [游戏实例管理](features-Instance-Management)
+- [SMAPI 管理](features-SMAPI-Management)
+- [设置与配置](features-Settings)

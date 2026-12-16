@@ -78,7 +78,7 @@ SVL-StardewValleyLauncher/
 └── SVL.sln
 ```
 
-用户数据（运行时，非仓库内）：`LocalApplicationData/SVL/Avalonia/`（见 [安装指南](../tutorials/Installation)）。
+用户数据（运行时，非仓库内）：`LocalApplicationData/SVL/Avalonia/`（见 [安装指南](tutorials-Installation)）。
 
 ## 模块提示
 
@@ -122,6 +122,6 @@ SVL-StardewValleyLauncher/
 
 ## 相关文档
 
-- [技术栈](./Tech-Stack)
-- [构建项目](./Building)
-- [贡献指南](../community/Contributing)
+- [技术栈](development-Tech-Stack)
+- [构建项目](development-Building)
+- [贡献指南](community-Contributing)

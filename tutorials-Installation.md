@@ -185,13 +185,13 @@ Avalonia 用户数据目录（`LocalApplicationData/SVL/Avalonia/`）：
 | Linux | `~/.local/share/SVL/Avalonia/` |
 | macOS | `~/Library/Application Support/SVL/Avalonia/` |
 
-常见文件：`settings.json`、`instances-registry.json`、`instance-launch-settings.json`。详见 [设置与配置](../features/Settings)。
+常见文件：`settings.json`、`instances-registry.json`、`instance-launch-settings.json`。详见 [设置与配置](features-Settings)。
 
 ## 常见问题
 
 ### 如何关闭匿名活跃统计？
 
-设置页无开关。启动前设置环境变量 `SVL_DISABLE_ANON_TELEMETRY=1`（或 `true`）。详见 [设置与配置 · 匿名活跃统计](../features/Settings#匿名活跃统计)。
+设置页无开关。启动前设置环境变量 `SVL_DISABLE_ANON_TELEMETRY=1`（或 `true`）。详见 [设置与配置 · 匿名活跃统计](features-Settings#匿名活跃统计)。
 
 
 ### Q: 轻量包打不开 / 提示缺运行时
@@ -218,6 +218,6 @@ Avalonia 用户数据目录（`LocalApplicationData/SVL/Avalonia/`）：
 
 ## 下一步
 
-- [初次使用指南](./Getting-Started)
-- [创建游戏实例](./Creating-Instance)
-- [安装 Mod](./Installing-Mods)
+- [初次使用指南](tutorials-Getting-Started)
+- [创建游戏实例](tutorials-Creating-Instance)
+- [安装 Mod](tutorials-Installing-Mods)

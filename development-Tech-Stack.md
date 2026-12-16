@@ -121,6 +121,6 @@
 
 ## 相关文档
 
-- [项目结构](./Project-Structure)
-- [构建项目](./Building)
-- [贡献指南](../community/Contributing)
+- [项目结构](development-Project-Structure)
+- [构建项目](development-Building)
+- [贡献指南](community-Contributing)
